@@ -5,7 +5,7 @@ One-time purchase, no subscription, and your documents never leave your Mac.
 
 | | App | What it does | |
 |---|---|---|---|
-| <img src="https://applications.newpress.fr/img/pdf-paddock/icone.png" width="48" alt=""> | **[PDF-Paddock](https://applications.newpress.fr/pdf-paddock/en/)** | Prepares your PDFs for print: bleed, CMYK, PDF/X, text and object editing. | $19.90 |
+| <img src="https://applications.newpress.fr/img/pdf-paddock/icone.png" width="48" alt=""> | **[PDF-Paddock](https://applications.newpress.fr/pdf-paddock/en/)** | Prepares your PDFs for print: bleed, CMYK, PDF/X, text and object editing. | Coming soon |
 | <img src="https://applications.newpress.fr/img/vistadock/icone.png" width="48" alt=""> | **[VistaDock](https://applications.newpress.fr/en/vistadock/)** | Shows each app's windows when you point at the Dock, opens them all maximized, and lays out every window in a ⌥Tab switcher. | Coming soon |
 | <img src="https://applications.newpress.fr/img/brainbroom/icone.png" width="48" alt=""> | **[BrainBroom](https://applications.newpress.fr/en/brainbroom/)** | Finds the gigabytes your local AI left behind and tells you what you can safely delete. | Coming soon to the Mac App Store |
 
